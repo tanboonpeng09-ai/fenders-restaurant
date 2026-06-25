@@ -1,0 +1,6 @@
+{
+  "name": "Fenders Restaurant Concept",
+  "description": "Website Redesign Concept for Fenders Restaurant in Fairbanks, Alaska.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
